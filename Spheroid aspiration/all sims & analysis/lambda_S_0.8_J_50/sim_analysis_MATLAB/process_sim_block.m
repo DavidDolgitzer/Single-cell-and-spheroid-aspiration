@@ -42,7 +42,7 @@ function [timeCommon, meanData, semData, lower_k, higher_k, mean_k, ...
 %   lower_L_p, higher_L_p, mean_L_p : double
 %       Plateau aspiration length confidence bounds and mean
 %   lower_L_end, higher_L_end, mean_L_end : double
-%       Aspiration length at 160s confidence bounds and mean
+%       Aspiration length at 120s (mean ± SEM)
 %   fitData : array
 %       Fitted model evaluated at timeCommon points
 
@@ -172,10 +172,10 @@ meanData = mean_length;
 semData = sem_length;
 
 % =========================================================================
-% CALCULATE ASPIRATION LENGTH AT 160 SECONDS
+% CALCULATE ASPIRATION LENGTH AT 120 SECONDS
 % =========================================================================
 
-target_time = 160;  % [s]
+target_time = 120;  % [s]
 
 mean_L_end = interp1(timeCommon, meanData, target_time);
 sem_L_end = interp1(timeCommon, semData, target_time);
