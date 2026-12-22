@@ -127,7 +127,7 @@ To repeat the analysis for one parameter combination:
 2. Run `process_all_blocks.m`.
 3. Confirm that the corresponding `block_[force]_results.mat` files are created or updated.
 
-Script must be run from its own directory. Changes in analysis code will change the existing `block_XX_results.mat`, therefore changing the figure plots in python.]
+Script must be run from its own directory. Changes in analysis code will change the existing `block_XX_results.mat`, therefore changing the figure plots in python.
 
 ## Run simulations in Morpheus
 
